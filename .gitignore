@@ -1,0 +1,9 @@
+data-src/
+zapusk/
+dist/
+node_modules/
+__pycache__/
+.wrangler/
+.dev.vars
+graphify-out/
+*.log

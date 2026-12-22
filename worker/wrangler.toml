@@ -1,0 +1,12 @@
+name = "korablik-meet"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "korablik"
+database_id = "00000000-0000-0000-0000-000000000000"  # заменить после `wrangler d1 create korablik`
+
+[vars]
+ALLOWED_ORIGIN = "https://kochurin.github.io"
+# Секреты задаются только через `wrangler secret put`: SALT, ADMIN_TOKEN

@@ -1,0 +1,5 @@
+data-src/
+dist/
+zapusk/
+public/data/
+worker/.wrangler/
